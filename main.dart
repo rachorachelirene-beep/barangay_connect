@@ -22,12 +22,12 @@ class BranchTextPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Text representing the clone and enhanced branch version 3
+    // Text representing the clone and enhanced branch version 5
     final String cloneBranchText =
-        "This is the branch: clone\nEnhanced version of the main branch - v3";
+        "This is the branch: clone\nEnhanced version of the main branch - v5";
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Branch Text Demo - Version 3')),
+      appBar: AppBar(title: const Text('Branch Text Demo - Version 5')),
       body: Center(
         child: Text(
           cloneBranchText,
