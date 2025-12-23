@@ -10,38 +10,29 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter App!!',
+      title: 'Branch Text Demo',
+      home: const BranchTextPage(),
       debugShowCheckedModeBanner: false,
-      home: const MyHomePage(title: 'Flutter Example App'),
     );
   }
 }
 
-class MyHomePage extends StatefulWidget {
-  const MyHomePage({super.key, required this.title});
-
-  final String title;
-
-  @override
-  State<MyHomePage> createState() => _MyHomePageState();
-}
-
-class _MyHomePageState extends State<MyHomePage> {
-  final String branchName = 'main';
+class BranchTextPage extends StatelessWidget {
+  const BranchTextPage({super.key});
 
   @override
   Widget build(BuildContext context) {
+    // Text representing the clone and enhanced branch version 3
+    final String cloneBranchText =
+        "This is the branch: clone\nEnhanced version of the main branch - v3";
+
     return Scaffold(
-      appBar: AppBar(
-        title: Text(widget.title),
-      ),
+      appBar: AppBar(title: const Text('Branch Text Demo - Version 3')),
       body: Center(
         child: Text(
-          'This is the branch: $branchName',
-          style: const TextStyle(
-            fontSize: 20,
-            fontWeight: FontWeight.bold,
-          ),
+          cloneBranchText,
+          textAlign: TextAlign.center,
+          style: const TextStyle(fontSize: 20),
         ),
       ),
     );
